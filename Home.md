@@ -10,4 +10,15 @@ Best Time to Buy Stock I: O(n*n)的算法就是 2个for循环，之后记录一�
 Best Time to Buy Stock II:刚开始，我还在想用动态规划做，这道题用动态规划，是可以解的，但是这种一般可以交易无限次的，都是用贪心算法每次交易只要获利就抛售(让我联想到了Trapping Raining Water,每次多一个空格盛水的时候，都加上去)
 
 Best Time to Buy Stock III:只能进行2次交易，找到最大利润的那个,第一次从前面往后面遍历，第二次从后面往前面遍历，在一个数组里面的第i个位置 从0到i 记录最大利润，从i到prices.length记录一下最大利润,到最后加起来,比较一下。注意 第一个数组的
+
+
+2016 0619 和Joshua discuss! same tree 首先讨论的是DFS模板的问题
+            DFS(){
+            if(满足条件)
+               处理结果
+            DFS(n+1....)进入下一层函数调用
+            }
+          2.对于same tree的问题 首先明确几个特殊条件：假设存在2棵树pq, 如果p,q都为空的话,那么返回的结果是true. 如果任意一个为null，剩下一个不为null的话 ，就是返回false，最后再递归调用函数，判断p和q的左孩子和右孩子.
+             
+
             
