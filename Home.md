@@ -21,4 +21,16 @@ Best Time to Buy Stock III:只能进行2次交易，找到最大利润的那个,
           2.对于same tree的问题 首先明确几个特殊条件：假设存在2棵树pq, 如果p,q都为空的话,那么返回的结果是true. 如果任意一个为null，剩下一个不为null的话 ，就是返回false，最后再递归调用函数，判断p和q的左孩子和右孩子.
              
 
-            
+LeetCode: Recover tree 当我在定义节点的时候,在TreeNode的构造函数当中，多添加了一个left和right的节点的构造，但是leetcode1中就没有这样定义
+
+`public class TreeNode {`
+    `int val;`
+    `TreeNode left;`
+    `TreeNode right;`
+
+    `public TreeNode(int val,TreeNode left,TreeNode right){`
+        `this.val = val;`
+        `this.left = left;`
+        `this.right = right;`
+    `}`
+`}      `   
