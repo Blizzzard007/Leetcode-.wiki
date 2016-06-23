@@ -23,14 +23,20 @@ Best Time to Buy Stock III:只能进行2次交易，找到最大利润的那个,
 
 LeetCode: Recover tree 当我在定义节点的时候,在TreeNode的构造函数当中，多添加了一个left和right的节点的构造，但是leetcode1中就没有这样定义
 
-`public class TreeNode {`
-    `int val;`
-    `TreeNode left;`
-    `TreeNode right;`
-
-    `public TreeNode(int val,TreeNode left,TreeNode right){`
-        `this.val = val;`
-        `this.left = left;`
-        `this.right = right;`
-    `}`
-`}      `   
+public class TreeNode {
+    int val;
+    TreeNode left;
+    TreeNode right;
+    public TreeNode(int val,TreeNode left,TreeNode right){
+        this.val = val;
+        this.left = left;
+        this.right = right;
+    }
+}  
+Leetcode中是这样定义的
+public class TreeNode {
+      int val;
+      TreeNode left;
+      TreeNode right;
+      TreeNode(int x) { val = x; }
+  }
