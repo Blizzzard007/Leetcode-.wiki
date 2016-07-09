@@ -40,3 +40,8 @@ public class TreeNode {
       TreeNode right;
       TreeNode(int x) { val = x; }
   }
+
+
+二 链表的reverse
+   
+   无论是用python还是java或者说是用任意一种语言去实现链表的转置,都是新建一个current节点，把当前的current节点赋给head节点，之后不断的去移动head节点。包括双向链表的转置,要注意prev和next的设置。和单向链表的转置
