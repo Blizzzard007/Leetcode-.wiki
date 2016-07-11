@@ -58,3 +58,5 @@ public class TreeNode {
     ListNode left = sortList(head);
   
    这里的递归出口很好想,要进行排序的时候，至少是要有2个元素，所以说，这个程序的递归出口就是 if(head!=null&&head.next!=null)
+
+   链表的sort和我自己想的又不一样,记住了,链表的排序就是创建一个dummyNode,创建另外一个结点tail等于这个dummyNode，比较链表1和链表2的第一个值，将小的那一个接在tail的后面
