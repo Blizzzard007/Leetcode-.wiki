@@ -68,5 +68,7 @@ public class TreeNode {
 
    总结:按照上面的方法，每次找到一位的时候用StringBuilder来append这样一个数,最后返回一个这样的String.
 
+2.3 Combination Sum
+    这道题的需要重点理解和运用的就是，如何处理含有target的参数,抽象出此类问题的描述就是:给你一个target,你如何找到一个关于list的集合，使得他们的和为target,这类问题，我原来的直接思路就是，先求出来list的集合，再把list中的元素一个一个加起来.但是这样的话过于繁琐,所以这类问题，一般都是递归问题，target直接在递归的过程中去减去某一个数。最后target等于0,就是递归出口。
 
    
