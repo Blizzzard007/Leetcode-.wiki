@@ -71,4 +71,21 @@ public class TreeNode {
 2.3 Combination Sum
     这道题的需要重点理解和运用的就是，如何处理含有target的参数,抽象出此类问题的描述就是:给你一个target,你如何找到一个关于list的集合，使得他们的和为target,这类问题，我原来的直接思路就是，先求出来list的集合，再把list中的元素一个一个加起来.但是这样的话过于繁琐,所以这类问题，一般都是递归问题，target直接在递归的过程中去减去某一个数。最后target等于0,就是递归出口。
 
+2.4 Kth Largest Element in an Array
+    这道题最简单的做法就是先排序，然后取第k大的一个数，但是还有很多种做法，比如使用堆排序，注意java中定义堆是怎么做的
+    PriorityQueue<Integer> p = new PriorityQueue<Integer>();
+    for(int i = 0 ; i < nums.length; i++){
+            p.add(nums[i]);
+            if(p.size()>k) p.poll();
+        }
+        return p.poll();//这样的时间复杂度是nO(logk)因为堆的高度是logk,当一个元素移出去的时候，还要比较堆中的2个元素，再去移动着2个元素，这样的话时间复杂度就是2nO(logk),time complexity的问题，需要仔细考虑。
+之前想复杂了，我再想堆的操作到底应该是怎么操作，只要创建一个PriorityQueue的话，直接往里面加num[i]就可以了，然后poll出去。这道题当然还可以用快速排序来做，时间复杂度就变成了O(n)
+
+2.5 LeetCode 329. Longest Increasing Path in a Matrix 这道题的思路非常明显就是上下左右 总共4个DFS函数，时间复杂度是n的squre乘以4的mn次方，因为最长的Increasing Path只有可能是m*n每次都是向下遍历了这么多
+
+
+
+
+    
+
    
