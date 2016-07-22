@@ -85,7 +85,36 @@ public class TreeNode {
 
 
 
-
+2.6 ugly number:判断一个数是的factor是有多个，比如2,3,5我原来是只放在一个while循环里面去处理,肯定会出问题，索性就换一下，换成while循环,while循环里面的条件一般都是% 因为这样可以判断是否被整除
     
+public boolean isUgly(int num) {
+        while(num!=0){
+            if(num/2==0){
+                num = num/2;
+            }
+            if(num/3==0){
+                num = num/3;
+            }
+            if(num/5==0){
+                num = num/5;
+            }
+        }
+    }
 
+ public boolean isUgly(int num) {
+        if(num<=0)
+        return false;
+        
+        
+        while(num%2==0)
+        num=num/2;
+        while(num%3==0)
+        num=num/3;
+        while(num%5==0)
+        num=num/5;
+        if(num==0||num==1)
+        return true;
+        else 
+        return false;
+        }
    
