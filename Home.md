@@ -118,3 +118,15 @@ public boolean isUgly(int num) {
         return false;
         }
    
+2.7 Comparator的用法
+
+int compare(Object obj1, Object obj2)
+obj1 and obj2 are the objects to be compared. This method returns zero if the objects are equal. It returns a positive value if obj1 is greater than obj2. Otherwise, a negative value is returned.
+
+By overriding compare(), you can alter the way that objects are ordered. For example, to sort in reverse order, you can create a comparator that reverses the outcome of a comparison.
+
+    public int compare(Dog d, Dog d1){
+      return d.age - d1.age;
+   }
+这样就是从小到大排序的，如果是是d1.age-d.age就是从大到小排序的
+
